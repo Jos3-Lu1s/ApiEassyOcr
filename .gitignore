@@ -1,0 +1,17 @@
+# Entorno virtual
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Archivos de sistema
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs y temporales
+*.log
+*.sqlite3
